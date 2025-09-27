@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bikes Gallery</title>
+  <style>
+    
+    div{
+      width:1300px;
+      border:10px solid rgb(8, 29, 15);
+      padding: 100px;
+      margin:50px;
+      background-color: rgb(18, 53, 53);
+      
+    }
+    *{
+      background-color: rgb(8, 22, 19);
+    }
+    h1{
+      background-color: rgb(38, 168, 125);
+      border:solid 5px rgb(11, 17, 51);
+    }
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f7f7f7;
+    }
+    h1 {
+      color: #333;
+      margin-top: 20px;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 30px;
+    }
+    .gallery a {
+      text-decoration: none;
+      color: black;
+    }
+    .gallery img {
+      width: 250px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    p {
+      margin-top: 8px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🏍️ Popular Bikes 🏍️</h1>
+
+  <div class="gallery">
+    <a href="https://www.royalenfield.com/in/en/home/" target="_blank">
+    
+      <img src="https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/studio-shots/360/emerald/01.png" alt="Royal Enfield">
+      <p>Royal Enfield <br><b style="color:blanchedalmond;">Price 2,50,000</b></p>
+    </a>
+
+    <a href="https://www.bikewale.com/bajaj-bikes/" target="_blank">
+      <img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/bajaj-pulsar-n160-dual-channel-abs1725031145215.jpg?q=80" alt="Bajaj Pulsar">
+      <p>Bajaj Pulsar<br><b style="color: blanchedalmond;">Price 2,75,000</b></p>
+    </a>
+
+    <a href="https://www.yamaha-motor-india.com/yamaha-bikes.html" target="_blank">
+      <img src="https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r3/color/r3-blue.webp" alt="Yamaha R15">
+      <p>Yamaha R15<br><b style="color: blanchedalmond;">Price 3,65,000</b></p>
+    </a>
+
+    <a href="https://www.heromotocorp.com/en-in/motorcycles/practical/splendor-plus.html" target="_blank">
+      <img src="https://imgd.aeplcdn.com/310x174/n/cw/ec/127607/splendor-plus-xtec-right-side-view-4.webp?isig=0&q=80" alt="Honda CB350">
+      <p>Honda CB350<br><b style="color: blanchedalmond;">Price 1,75,000</b></p>
+    </a>
+
+    
+  </div>
+  <a href="https://www.bikedekho.com/"><b style="color:rgb(156, 144, 173)"><h2>Bike WebSite</h1> </b></a>
+
+</body>
+</html>
